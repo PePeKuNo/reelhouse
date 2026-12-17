@@ -299,7 +299,7 @@ GEM
       websocket-extensions (>= 0.2.0)
     websocket-extensions (0.3.0)
     zeitwerk (2.8.3)
-    zip_kit (6.4.3)
+    zip_kit (6.5.0)
 
 PLATFORMS
   aarch64-linux
@@ -451,7 +451,7 @@ CHECKSUMS
   websocket-driver (0.9.2) sha256=e209b7fc987347ece48aec8ef724f6281ae8d3c540bf018f2cfb84923339f576
   websocket-extensions (0.3.0) sha256=1492aabd79218294b564e67e9ee6a90abdac1a2981d35a49848bbc39754f0752
   zeitwerk (2.8.3) sha256=2c85125a8467ce069e20123d1e709a08955c9d29c118c25b46b7b7fafdbb92e5
-  zip_kit (6.4.3) sha256=f7beaa940f79244c06c2e569b90e7147e000e59a808a891769aec51aa89cde24
+  zip_kit (6.5.0) sha256=8c09a40decc27c2ff42cf06bbc40ada754274c0811c1c0d9c3a638409ed13a3d
 
 BUNDLED WITH
   4.1.0
